@@ -1,0 +1,29 @@
+````markdown name=README.md
+# 🎾 CARP - Raquettes de Tennis Personnalisées
+
+Site web moderne et magnifique pour showcaser et vendre des raquettes de tennis personnalisées!
+
+## ✨ Caractéristiques
+
+### 🛍️ Boutique Publique
+- **6 Raquettes Exclusives** avec descriptions détaillées
+- **Système de Panier Complet** avec ajout/suppression de produits
+- **Stockage Local** - Votre panier est sauvegardé automatiquement
+- **Interface Fluide** avec animations élégantes
+
+### 🔐 Zone VIP Exclusive
+- **Bouton Secret Caché** (petit 🔐 en bas à droite)
+- **Code d'Accès**: `1008`
+- **Collection Spéciale**:
+  - 3 Raquettes de Collection Rare (499€ - 599€)
+  - 5 Vêtements Premium (39€ - 89€)
+- **Design Exclusif** avec thème rose/magenta
+
+### 🎨 Design Moderne
+- **Gradients Neon** - Bleu cyan et rose magenta
+- **Animations Fluides** - Effets glow et transitions douces
+- **Responsive Design** - Compatible mobile, tablette et desktop
+- **Navigation Sticky** - Accès facile à toutes les fonctionnalités
+- **Thème Sombre** - Élégant et facile pour les yeux
+
+## 📁 Structure du Projet
