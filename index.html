@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARP - Raquettes de Tennis Personnalisées</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎾 CARP</div>
+            <div class="nav-links">
+                <a href="#home">Accueil</a>
+                <a href="#shop">Boutique</a>
+                <a href="#about">À Propos</a>
+                <button class="cart-btn" id="cartBtn">🛒 Panier (<span id="cartCount">0</span>)</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>CARP</h1>
+            <p class="hero-subtitle">Raquettes de Tennis Personnalisées Premium</p>
+            <p class="hero-description">Découvrez nos raquettes uniques, entièrement personnalisées et conçues pour les champions</p>
+            <button class="cta-btn" onclick="document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">Découvrir la Collection</button>
+        </div>
+        <div class="hero-glow"></div>
+    </section>
+
+    <!-- Section Boutique -->
+    <section id="shop" class="shop">
+        <h2>Nos Raquettes Exclusives</h2>
+        <div class="products-grid" id="productsGrid">
+            <!-- Les produits seront générés par JavaScript -->
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+    <section id="about" class="about">
+        <h2>À Propos de CARP</h2>
+        <div class="about-content">
+            <p>CARP est une marque spécialisée dans la création de raquettes de tennis personnalisées de haute qualité. Chaque raquette est conçue avec passion et expertise pour offrir performances et style.</p>
+            <p>Nous proposons également une collection VIP exclusive réservée à nos clients les plus fidèles.</p>
+        </div>
+    </section>
+
+    <!-- Modal Panier -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>Votre Panier</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <strong>Total: <span id="cartTotal">0.00</span>€</strong>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Procéder au Paiement</button>
+        </div>
+    </div>
+
+    <!-- Modal Zone VIP -->
+    <div class="modal" id="vipModal">
+        <div class="modal-content vip-modal">
+            <span class="close" onclick="closeVIP()">&times;</span>
+            <h2>🔐 Zone VIP - Code d'Accès</h2>
+            <p>Entrez le code secret pour accéder à la collection exclusive:</p>
+            <input type="password" id="vipCode" placeholder="Entrez le code..." class="vip-input">
+            <button class="vip-btn" onclick="checkVIPCode()">Accéder</button>
+            <p id="vipError" class="error-msg"></p>
+        </div>
+    </div>
+
+    <!-- Section VIP Cachée -->
+    <section id="vipSection" class="vip-section hidden">
+        <div class="vip-header">
+            <h2>👑 Collection VIP Exclusive - CARP 👑</h2>
+            <p>Raquettes de Collection & Vêtements Premium</p>
+        </div>
+        <div class="vip-tabs">
+            <button class="tab-btn active" onclick="switchVIPTab('racquets')">🎾 Raquettes Collection</button>
+            <button class="tab-btn" onclick="switchVIPTab('clothing')">👕 Vêtements Premium</button>
+        </div>
+        <div class="vip-grid" id="vipGrid">
+            <!-- Contenu VIP généré par JavaScript -->
+        </div>
+    </section>
+
+    <!-- Bouton Secret -->
+    <button class="secret-btn" id="secretBtn" title="Vous avez trouvé le bouton secret!">🔐</button>
+
+    <footer>
+        <p>&copy; 2026 CARP - Raquettes de Tennis Personnalisées. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
